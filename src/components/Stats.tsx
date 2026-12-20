@@ -5,7 +5,7 @@ import { featured, smaller } from "@/data/projects";
 export default function Stats() {
   const stats = [
     { value: "8.18", label: "CGPA" },
-    { value: "Top 1", label: "Coder in my Collage" },
+    { value: "100+", label: "DSA Problems Solved!" },
     { value: String(featured.length + smaller.length + "+"), label: "Projects built" },
     { value: String(certificates.length+ "+"), label: "Certificates earned" },
     
